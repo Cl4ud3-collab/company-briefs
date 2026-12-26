@@ -1,0 +1,5 @@
+pydantic>=2
+anthropic>=1
+openai>=1
+playwright>=1.40
+pytest>=8
